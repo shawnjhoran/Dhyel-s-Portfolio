@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shawn Jhoran Gianan | Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background:#0b1220;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    margin:0 12px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(-45deg,#1e3a8a,#0f172a,#2563eb,#0ea5e9);
+    background-size:400% 400%;
+    animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:4px solid #38bdf8;
+    object-fit:cover;
+    margin-bottom:15px;
+    box-shadow:0 0 20px rgba(56,189,248,0.6);
+}
+
+.hero h1{
+    font-size:3rem;
+    margin:10px 0;
+}
+
+.hero span{
+    color:#fbbf24;
+}
+
+.hero p{
+    font-size:1.2rem;
+    opacity:0.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    border-radius:25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:white;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:15px;
+    width:260px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.15);
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    padding:20px;
+    text-align:center;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h2>Shawn Dev</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <img src="profile.jpg" alt="Shawn Jhoran Gianan">
+        <h1>Hi, I'm <span>Shawn Jhoran</span></h1>
+        <p>BSIT Student | Future Web Developer | Tech Enthusiast</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am <b>Shawn Jhoran Gianan</b>, a BSIT student passionate about web development,
+        programming, and building modern responsive websites.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="container">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">GitHub</div>
+        <div class="card">Responsive Design</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="container">
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio using HTML & CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Student System</h3>
+            <p>Basic system for managing student records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Calculator App</h3>
+            <p>Simple JavaScript calculator project.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p><b>Name:</b> Shawn Jhoran Gianan</p>
+    <p><b>Course:</b> BSIT</p>
+    <p><b>Phone:</b> 09766136313</p>
+    <p><b>Email:</b> shawnjhoran12@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Shawn Jhoran Gianan | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
